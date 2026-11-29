@@ -1,0 +1,17 @@
+{
+  "name": "dryad-registry",
+  "private": true,
+  "type": "module",
+  "description": "The checks that run on pull requests to the Dryad package registry.",
+  "license": "MIT",
+  "packageManager": "pnpm@12.17.0",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "validate": "node scripts/validate.mjs",
+    "test": "node --test \"test/*.test.mjs\"",
+    "coverage": "node --test --experimental-test-coverage --test-coverage-lines=80 \"test/*.test.mjs\""
+  },
+  "dependencies": {
+    "smol-toml": "1.9.1"
+  }
+}
